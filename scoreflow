@@ -1,0 +1,7 @@
+#!/bin/zsh
+set -e
+root="${0:A:h}"
+python="${SCOREFLOW_PYTHON:-$root/.runtime/venv/bin/python}"
+[[ -x "$python" ]] || python=python3
+export PYTHONPATH="$root/src${PYTHONPATH:+:$PYTHONPATH}"
+exec "$python" -m scorehelp "$@"

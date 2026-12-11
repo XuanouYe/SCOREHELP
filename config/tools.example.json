@@ -1,0 +1,27 @@
+{
+  "omr": {
+    "JAVA_HOME": null,
+    "AUDIVERIS_BIN": "github-com-hibikiwtnb-audiveris-bandscore-skill/work/audiveris-bandscore/app/build/install/app/bin/Audiveris",
+    "WORK_DIR": null,
+    "MUSESCORE_BIN": null,
+    "PADDLE_OCR_SERVER": "github-com-hibikiwtnb-audiveris-bandscore-skill/work/audiveris-bandscore/dev/paddleocr/paddle_ocr_server.py",
+    "PADDLE_OCR_URL": "http://127.0.0.1:8868",
+    "OCR_PYTHON": ".runtime/ocr/bin/python",
+    "POPPLER_BIN": null,
+    "TEMPLATE_ROOT": "github-com-hibikiwtnb-audiveris-bandscore-skill/work/audiveris-bandscore/skill"
+  },
+  "ebook": {
+    "setup_python": null,
+    "python": ".runtime/ebook/bin/python",
+    "pdftoppm": null,
+    "epubcheck_jar": ".runtime/ebook-tools/epubcheck/epubcheck.jar",
+    "llama_server": ".runtime/ebook-tools/llama/llama-b12068/llama-server",
+    "java": null
+  },
+  "video": {
+    "chrome": null,
+    "node": null,
+    "path_prepend": [],
+    "python": ".runtime/video/bin/python"
+  }
+}

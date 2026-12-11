@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "audiveris": {
+    "base_commit": "66a889d1adaa0ade92aefcd245b23b8f0727c11f",
+    "peripheral_snapshot": "87c218a",
+    "upstream": "https://github.com/hibikiwtnb/audiveris-bandscore.git"
+  },
+  "video": {
+    "base_commit": "afe6cd7b12ff79b9cd3ebecf3ef50ad26a881646",
+    "repository": "https://github.com/tofucurd/score-sync-video",
+    "maintained_code": "src/scorehelp/video",
+    "resources": "src/scorehelp/resources/video",
+    "license": "licenses/score-sync-video-MIT.txt"
+  },
+  "scope": "Public source provenance only; local patched OMR engine, build receipts and historical maintenance records are not included."
+}

@@ -1,0 +1,22 @@
+# Local environment, input media, and generated task data
+.DS_Store
+.runtime/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+input/
+output/
+work/
+config/tools.json
+*.local.json
+.env
+.env.*
+*.pem
+*.key
+github-com-hibikiwtnb-audiveris-bandscore-skill/
+examples/*.pdf
+src/scorehelp/resources/video/assets/fonts/*.otf
+src/scorehelp/resources/video/version-fonts/*.otf
+skills/score-sync-video/.runtime/
+skills/score-sync-video/.pytest_cache/
