@@ -12,6 +12,12 @@ A piano student preparing a Bach invention can pair a MusicXML score with a refe
 
 A teacher or music enthusiast can also align the same passage to two recordings and watch them in sequence with a shared score layout. This makes it easier to follow differences in phrasing and tempo while keeping the same score reference. Review the alignment against each recording before using the video as study material.
 
+## Video demos
+
+[Watch the Score Sync playlist on YouTube](https://www.youtube.com/playlist?list=PLaay5IqybwJo)
+
+The playlist includes comparisons of passages from Brahms's Fourth Symphony and Dvořák's Seventh. The reusable agent skill guides score preparation, aligns each recording to the same score, and runs timing checks before rendering. Viewers can follow the score as they listen and compare how different conductors shape the same passage. Reusing the workflow cuts down on manual syncing and video editing.
+
 ## Workflow
 
 ```mermaid
