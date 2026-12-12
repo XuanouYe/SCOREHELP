@@ -6,6 +6,12 @@ SCOREHELP combines score-processing tools, numerical audio alignment, notation r
 
 > This is a source-only portfolio snapshot of a locally maintained research/personal tool. Recordings, scores, finished videos, active task data, machine-specific configuration, third-party executable builds, and large optional font binaries are intentionally not distributed. End-to-end rendering needs the external environment described below.
 
+## Use case: following a score before practice
+
+A piano student preparing a Bach invention can pair a MusicXML score with a reference recording to create a score-following video. Before sitting at the keyboard, they can replay a difficult phrase, see which measures they are hearing, and mark where the second voice enters. The marked measures then become a starting point for the next practice session.
+
+A teacher or music enthusiast can also align the same passage to two recordings and watch them in sequence with a shared score layout. This makes it easier to follow differences in phrasing and tempo while keeping the same score reference. Review the alignment against each recording before using the video as study material.
+
 ## Workflow
 
 ```mermaid
